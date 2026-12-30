@@ -28,6 +28,22 @@ This repo will hold the training pipeline, the QLoRA configuration and the
 eval harness. Both the weights and the training corpus are meant to be
 genuinely publishable, released through the Bundu Foundation rather than sold.
 
+## Knowledge and evaluation direction
+
+Zimbabwe is the first country, not the scope limit. The research and
+training programme should prioritise African languages, mixed-language
+questions, everyday life, local agriculture, weather literacy, informal
+enterprise and emerging-market contexts where frontier models may have gaps.
+Law and policy are an early retrieval proof, not the intended model identity.
+
+Build permissioned, attributable and consent-aware datasets; record language,
+region, domain, source rights, freshness and evaluation split. Keep retrieval
+and training eligibility distinct. Evaluate local-language quality, citation
+accuracy, uncertainty, source coverage, low-resource hardware and privacy;
+report failures and country/language gaps rather than inferring coverage.
+This is a research direction, not a claim that training or publication has
+occurred. See [the parent product direction](https://github.com/shamwari-ai/shamwari/blob/main/docs/product-positioning.md).
+
 ## Scope
 
 It reads `mind_training_chunks` **and nothing else**. That narrowness is the
